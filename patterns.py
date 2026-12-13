@@ -1,3 +1,4 @@
+# Nested-loop program to print star/number patterns
 print("MULTIPLICATION TABLE FROM 1 TO 10")
 print("---------------------------------")
 for i in range(1,11):
