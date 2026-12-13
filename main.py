@@ -1,3 +1,4 @@
+# Main program importing and using mymath module
 import mymath
 print("1.Factorial")
 print("2.Check Prime Number")
